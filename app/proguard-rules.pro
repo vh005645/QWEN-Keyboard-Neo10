@@ -1,0 +1,4 @@
+-keep class com.iqoo.iosime.VietnameseiOSIME { *; }
+-keep class com.iqoo.iosime.ui.KeyboardCanvasView { *; }
+-keep class com.iqoo.iosime.engine.hitbox.DynamicHitboxCalculator { *; }
+-keep class com.iqoo.iosime.engine.input.TelexProcessor { *; }
